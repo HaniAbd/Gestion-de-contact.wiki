@@ -1,1 +1,1 @@
-# Welcome to the Gestion-de-contact wiki!
+# Welcome to the Gestion-de-contact!
